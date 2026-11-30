@@ -17,6 +17,7 @@ I build production systems where correctness, scale, and operational clarity mat
 | [**CodeSage AI**](https://github.com/ANIRUDH-VADERA/CodeSage-AI) | Hybrid retrieval (BM25 + vectors + entity graph) over code, runbooks, and incidents, with cited answers, auto-generated wiki pages, and a PR guardrail that flags changes resembling past outages. Inspired by Karpathy's idea of an LLM-maintained wiki. |
 | [**TwinAI**](https://github.com/ANIRUDH-VADERA/TwinAI) | A passive agent that turns an engineer's IDE, terminal, and review activity into a queryable "digital twin" with confidence-scored answers and expert routing. |
 | [**GCS Archival Framework**](https://github.com/ANIRUDH-VADERA/gcs-archival-framework) | Age-based archival of cold GCS data with Storage Transfer Service: batch planning, cost estimates, an idempotent job ledger, and verification. |
+| [**GroundedCV**](https://github.com/ANIRUDH-VADERA/GroundedCV) | Evidence-grounded CV tailoring with two local LLMs (Qwen2.5 via Hugging Face Transformers): the models only select and rank facts, while Python keeps every claim verbatim. IIT Kharagpur Applied AI capstone (Certificate of Merit). |
 | [**Portfolio**](https://github.com/ANIRUDH-VADERA/portfolio) | Interactive portfolio built with React and Three.js. |
 
 ## Selected Work at Walmart
@@ -38,11 +39,11 @@ I build production systems where correctness, scale, and operational clarity mat
 
 - **Languages:** Scala, Java, Python, SQL
 - **Databases:** PostgreSQL (HikariCP, Flyway), MySQL, BigQuery
-- **Backend and Distributed Systems:** Microservices, REST APIs, Event-Driven Architecture, Akka, ZIO, Apache Camel
+- **Backend and Distributed Systems:** Microservices, REST APIs, Event-Driven Architecture, Concurrency, Akka, ZIO, Apache Camel
 - **Big Data and Streaming:** Kafka, Spark, Spark Streaming, Spark SQL, PySpark, Pub/Sub, Airflow, Dataproc
 - **Cloud and DevOps:** Google Cloud Platform, Cloud Run Functions, Dataflow, Docker, Kubernetes, Helm, Terraform
 - **CI/CD and Observability:** Jenkins, ArgoCD, Git, Prometheus, Grafana, OpenTelemetry, Splunk, Superset, Tableau
-- **AI:** LLMs, NLP, RAG, ChromaDB, FAISS, AI Agents, MCP
+- **AI/ML:** LLMs, RAG, AI Agents, MCP, LangChain, Hugging Face Transformers, PyTorch, FAISS, ChromaDB, LLM Evals and Guardrails
 - **Testing:** ScalaTest, Mockito, integration and load testing
 
 ## Ask Me About
@@ -57,6 +58,7 @@ I build production systems where correctness, scale, and operational clarity mat
 
 - **LeetCode Knight** (top 5% globally): peak rating 1981, 1,100+ problems, [rank 668 in Weekly Contest 341](https://leetcode.com/contest/weekly-contest-341/ranking/27/?region=global_v2)
 - **Making a Difference Award**, Walmart Global Tech, FY2025
+- [**Certificate of Merit**](https://drive.google.com/file/d/1oBUi_5VOJf46XvyvzHhCGwILw7MaEyjp/view?usp=sharing), Applied AI for Real-World Applications, IIT Kharagpur AI4ICPS (2026)
 - Finalist, Walmart FDF AI Hackathon and DevJams'21 (Google Developer Student Clubs VIT)
 - B.Tech in Computer Science, Vellore Institute of Technology (CGPA 9.53/10)
 
