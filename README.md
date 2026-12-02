@@ -14,7 +14,7 @@ I build production systems where correctness, scale, and operational clarity mat
 
 | Project | What it is |
 | --- | --- |
-| [**CodeSage AI**](https://github.com/ANIRUDH-VADERA/CodeSage-AI) | Hybrid retrieval (BM25 + vectors + entity graph) over code, runbooks, and incidents, with cited answers, auto-generated wiki pages, and a PR guardrail that flags changes resembling past outages. Inspired by Karpathy's idea of an LLM-maintained wiki. |
+| [**CodeSage AI**](https://github.com/ANIRUDH-VADERA/CodeSage-AI) | Hybrid retrieval (BM25 + vectors + entity graph) over code, runbooks, and incidents, orchestrated with LangGraph, with cited answers, auto-generated wiki pages, and a PR guardrail that flags changes resembling past outages. Inspired by Karpathy's idea of an LLM-maintained wiki. |
 | [**TwinAI**](https://github.com/ANIRUDH-VADERA/TwinAI) | A passive agent that turns an engineer's IDE, terminal, and review activity into a queryable "digital twin" with confidence-scored answers and expert routing. |
 | [**GCS Archival Framework**](https://github.com/ANIRUDH-VADERA/gcs-archival-framework) | Age-based archival of cold GCS data with Storage Transfer Service: batch planning, cost estimates, an idempotent job ledger, and verification. |
 | [**GroundedCV**](https://github.com/ANIRUDH-VADERA/GroundedCV) | Evidence-grounded CV tailoring with two local LLMs (Qwen2.5 via Hugging Face Transformers): the models only select and rank facts, while Python keeps every claim verbatim. IIT Kharagpur Applied AI capstone (Certificate of Merit). |
@@ -43,7 +43,7 @@ I build production systems where correctness, scale, and operational clarity mat
 - **Big Data and Streaming:** Kafka, Spark, Spark Streaming, Spark SQL, PySpark, Pub/Sub, Airflow, Dataproc
 - **Cloud and DevOps:** Google Cloud Platform, Cloud Run Functions, Dataflow, Docker, Kubernetes, Helm, Terraform
 - **CI/CD and Observability:** Jenkins, ArgoCD, Git, Prometheus, Grafana, OpenTelemetry, Splunk, Superset, Tableau
-- **AI/ML:** LLMs, RAG, AI Agents, MCP, LangChain, Hugging Face Transformers, PyTorch, FAISS, ChromaDB, LLM Evals and Guardrails
+- **AI/ML:** LLMs, RAG, AI Agents, LangGraph, MCP, LangChain, Hugging Face Transformers, PyTorch, FAISS, ChromaDB, LLM Evals and Guardrails
 - **Testing:** ScalaTest, Mockito, integration and load testing
 
 ## Ask Me About
